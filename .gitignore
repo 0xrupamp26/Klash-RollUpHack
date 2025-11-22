@@ -1,0 +1,45 @@
+# Ignore build artifacts
+target/
+artifacts/
+cache/
+
+# Ignore dependencies
+node_modules/
+Cargo.lock
+
+# Ignore deployment files
+deployments/*.json
+!deployments/.gitkeep
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ignore coverage
+coverage/
+coverage.json
+*.lcov
+
+# Ignore typechain
+typechain/
+typechain-types/
+
+# Ignore hardhat
+.hardhat/
+
+# Ignore temporary files
+*.tmp
+*.temp
